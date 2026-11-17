@@ -1,0 +1,73 @@
+{
+  "source_url": "https://araratparkhotel.ru/centr-goroda/",
+  "source_catalog": "https://araratparkhotel.ru/nomera-i-lyuksy/",
+  "migration_card_requirement": "Exactly three distinct cheapest categories from the live general catalog, with comparable current prices. Current local suite cards are visual examples, not the final selection.",
+  "preview_room_ids": [
+    "178207",
+    "178205",
+    "178202"
+  ],
+  "forms": [
+    {
+      "id": "city-search",
+      "mode": "demonstration_only_no_submission",
+      "action": null,
+      "method": "get (HTML default; submit prevented locally)",
+      "fields": [
+        {
+          "name": "arrival",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "departure",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "adults",
+          "type": "select",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "city-booking-details",
+      "mode": "demonstration_only_no_submission",
+      "action": null,
+      "method": "get (HTML default; submit prevented locally)",
+      "fields": [
+        {
+          "name": "room",
+          "type": "select",
+          "required": false
+        },
+        {
+          "name": "arrival",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "departure",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "adults",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "children",
+          "type": "number",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "real_booking": "Reuse the existing native module from another working page; do not publish demo forms as booking handlers.",
+  "template": "Preserve live header, footer, menus, back-to-top and all shared components; do not replace with offline copies.",
+  "faq_count": 10,
+  "handoff_instruction": "ИНСТРУКЦИЯ-ДЛЯ-CODEX.txt",
+  "actions": "Карта-действий.tsv"
+}

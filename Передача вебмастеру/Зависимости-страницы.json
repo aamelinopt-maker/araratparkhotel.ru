@@ -1,0 +1,408 @@
+{
+  "entry": "index.html",
+  "runtime_file_count": 80,
+  "files": [
+    {
+      "path": "ararat-colors.css",
+      "bytes": 683,
+      "sha256": "21caac0490ffbab0034d44cbf5dc009ac32e64edffb73d96d1c9f10c6d026fcb"
+    },
+    {
+      "path": "ararat-fonts.css",
+      "bytes": 1381,
+      "sha256": "51a1b64330ce1acdd3ff970e1895501a1b591e600de5511fa367b6860b42bc8e"
+    },
+    {
+      "path": "ararat-spacing.css",
+      "bytes": 1521,
+      "sha256": "b465f6e1dcdaebdc4d250a23dbd441cace850449bbbfaa9d482e079aff001195"
+    },
+    {
+      "path": "ararat-typography.css",
+      "bytes": 1140,
+      "sha256": "23abd2a30eb4ab8b4f95522c18b29dc59e005e0bd62c50f5a8a06159738f8019"
+    },
+    {
+      "path": "assets/city/hotel-entrance-1280.webp",
+      "bytes": 180188,
+      "sha256": "6a2ee5d9067ae018e4520d14c2a44dc3112a8dc8dfc25aa5d40232cbab5b6822"
+    },
+    {
+      "path": "assets/city/hotel-entrance-1920.webp",
+      "bytes": 331156,
+      "sha256": "9a17aff058469f0e5d6cac4009be7f64350a7177a8faa9bb04adab24c6edacad"
+    },
+    {
+      "path": "assets/city/hotel-entrance-640.webp",
+      "bytes": 58234,
+      "sha256": "d9260c64c254f62f2ad51a806655f1674e73249aaddc8a95606af7aa3cb4fc1a"
+    },
+    {
+      "path": "assets/city/hotel-entrance-mobile-480.webp",
+      "bytes": 38380,
+      "sha256": "906a2c540b105a2141b2f8ab07ff8b4ef0e768b9f8f6de1e2c97815fc7b05c57"
+    },
+    {
+      "path": "assets/city/hotel-entrance-mobile-960.webp",
+      "bytes": 116160,
+      "sha256": "1a5959d9caa2756b8b43cac5b11c491d44ef206792af1021af052318a7192005"
+    },
+    {
+      "path": "assets/city/hotel-exterior-480.webp",
+      "bytes": 66428,
+      "sha256": "fc9d0a19a6e6ca3d0f6d0a38a1d2f33b1b05b971cdab7c34e1e669cbc3dc1ce4"
+    },
+    {
+      "path": "assets/city/hotel-exterior-592.webp",
+      "bytes": 105800,
+      "sha256": "6f2b9f525ca408c76f37cdd77ba76b2dffe93c5cf428f9bbd344fc0bf09960ea"
+    },
+    {
+      "path": "assets/fonts/1Ptug8zYS_SKggPNyC0ITw-15df53a1ea.woff2",
+      "bytes": 48264,
+      "sha256": "b1bef1f03a77a36fc257c5525e32a1dd621bb6f935b743a419da7ed0b18dc8f5"
+    },
+    {
+      "path": "assets/fonts/1Ptug8zYS_SKggPNyCAIT5lu-86ab9a32bd.woff2",
+      "bytes": 26988,
+      "sha256": "36920a27f3f245302f04e96a331d42b81dceda91b5229dfd757873bf12db4b05"
+    },
+    {
+      "path": "assets/fonts/1Ptug8zYS_SKggPNyCIIT5lu-425ba9eeb8.woff2",
+      "bytes": 11384,
+      "sha256": "49d1df38711652b72cbb3ed91dfda0a981b88f75be4abb02eb6640f74f2a5bee"
+    },
+    {
+      "path": "assets/fonts/1Ptug8zYS_SKggPNyCMIT5lu-341ec48fcf.woff2",
+      "bytes": 31480,
+      "sha256": "2d603982caea60f15b741581c9e7bd88d1a7680fc52978137f9bc67c2dec61e0"
+    },
+    {
+      "path": "assets/fonts/1Ptug8zYS_SKggPNyCkIT5lu-0f528fb740.woff2",
+      "bytes": 25864,
+      "sha256": "ac99ad1c437b60ef445a7c13c958d4d574ef98050de2ccf182ba6ccdb3bfbdfd"
+    },
+    {
+      "path": "assets/fonts/eicons-1828205216.woff2",
+      "bytes": 108152,
+      "sha256": "1d7ab8c66c7fbbf2059cc927b4a2533de146e2cd05179763a55a00e85721b4bc"
+    },
+    {
+      "path": "assets/fonts/fa-solid-900-16bcd2ff1d.woff2",
+      "bytes": 78196,
+      "sha256": "d0b4256abed72481585662971262eabee345c19f837af00d7ce24239d3b40eef"
+    },
+    {
+      "path": "assets/fonts/woodmart-font-1-400-d3cc14ab58.woff2",
+      "bytes": 11972,
+      "sha256": "beeb207d1e693dd550d53e341a0536ad010a8799131dcbbdd0857711c5c7506d"
+    },
+    {
+      "path": "assets/media/07-07-2022-03_04_35-f4dcb00876.jpg",
+      "bytes": 82531,
+      "sha256": "de1d77abe3a686b6f3b70a7616626a7a704cc3b81b09f423f4ab5d0529ad4b92"
+    },
+    {
+      "path": "assets/media/07-07-2022-03_05_17-f42d35727c.jpg",
+      "bytes": 99014,
+      "sha256": "0383c8d52ddc5a40ac5b6d4d412e50aad3381d7faf1a437fbc30ce793af1cedb"
+    },
+    {
+      "path": "assets/media/6Q3A7980_done-ff129043ee.webp",
+      "bytes": 476806,
+      "sha256": "d688f4ebed4fadabbd963651c0e3d042a8c4b77f28c4c8a63b83111f4c9ad39f"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Park-Suite-Terrace-2-1aa7a1f580.webp",
+      "bytes": 329308,
+      "sha256": "3f4844e9fb0825af505cbf8e0135ec7a7a5035fef9f937c17e89f99809227c5e"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-Bathro-92d17be65b.webp",
+      "bytes": 80496,
+      "sha256": "b7f104cab6acdb5f1273c0e2a4ccf27ec758dbe49f5a23300fe5df79dfc120d5"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-Bedroo-6d089e0eae.jpg",
+      "bytes": 241941,
+      "sha256": "11cec2eff2072f02899805c8e69eaad9bfb15372857767f65fc00604ff5cfcb3"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-3fa2dd9cb4.webp",
+      "bytes": 121378,
+      "sha256": "1d92bde7fbec125dc07628bc1ad3e76c704277c1ef7dbf68b9f302b2c1f15f66"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-578fa2cc5a.webp",
+      "bytes": 91480,
+      "sha256": "046537680a53f8db4050bd8d1f5467a4db1cc5405c56f61679645ac04dadfd31"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-948b38dc32.webp",
+      "bytes": 101574,
+      "sha256": "34c96e9ae501be46e5aa7a9485940cbee2066ffb0cc97901c9d802927242d382"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-de44f0f415.webp",
+      "bytes": 100136,
+      "sha256": "2d6c0f188ee24f80b33573b68f462e91fdddd516d3c711e56874f38d227d8e61"
+    },
+    {
+      "path": "assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-f0552a59f7.webp",
+      "bytes": 106292,
+      "sha256": "a1319391bd264b25ebf99ea524ce4c6161db2abe63bb13d9eeb81b3d91f58199"
+    },
+    {
+      "path": "assets/media/Ararat_Parh_Hyatt_Moscow_Penthouse_Living_Bed-e784797d14.webp",
+      "bytes": 249738,
+      "sha256": "e908e83295ef77d256ed0d59f55e3c3e9ff709908a23dd7b3a55670b22bdcbcb"
+    },
+    {
+      "path": "assets/media/Google-a50523381e.svg",
+      "bytes": 396,
+      "sha256": "e5515baa6ac15acd3e1bf5baa1617ddd6bb8d75dfb385587d6a831d71a305195"
+    },
+    {
+      "path": "assets/media/Park-Suite-5_3_11zon_11zon-1-scaled-c4c1b5451b.jpg",
+      "bytes": 350701,
+      "sha256": "0f84e8512f396bf1b03ecc3aac07e520f8e75017232a76d315dae5156363a445"
+    },
+    {
+      "path": "assets/media/Park-Suite_2_11zon-d5fbf3c687.jpg",
+      "bytes": 289648,
+      "sha256": "01d27818951ab6bf1774427954a93da4484b9e7ba309e0877c9fa6d78d71745d"
+    },
+    {
+      "path": "assets/media/Park-Terrace-Suite-View-2_3_11zon-24a3050186.jpg",
+      "bytes": 352574,
+      "sha256": "c7ce02e03d45c501212ae29dc8b0d9ed6ed0b5eee1de8b5de77255caee4ebcd7"
+    },
+    {
+      "path": "assets/media/Tripadvisor-41ba69c10e.svg",
+      "bytes": 727,
+      "sha256": "65ab0d0e855dda3a319583bae2d78cae52c430c144ae4c3257e0ddb5dade4eb1"
+    },
+    {
+      "path": "assets/media/Volodin_75A0505-HDR_6_11zon_11zon-scaled-6f79e5f68c.jpg",
+      "bytes": 449863,
+      "sha256": "a53201ce5841b159aa7a4fcac0c67c5df6e6f7da6f5b542530f8bf2db4858150"
+    },
+    {
+      "path": "assets/media/Volodin_75A0729_7_11zon_11zon-scaled-debacc818a.jpg",
+      "bytes": 396018,
+      "sha256": "b21bb8c056660307d3011bfbfe8dd7046d507f1d7cdf05d77ee12255d971f0cf"
+    },
+    {
+      "path": "assets/media/Volodin_75A6099-HDR-2-2-scaled-f45d8adfe0.webp",
+      "bytes": 367310,
+      "sha256": "b026442aa87646e8c7b87c3702b46b33894cc9d1c515f8edd0548c5ca2b465db"
+    },
+    {
+      "path": "assets/media/Volodin_75A6109-HDR-2-2-scaled-3eb5bcd4ba.webp",
+      "bytes": 370040,
+      "sha256": "5628cc99a49316ec15cce5620824ec2a5a863109418ce9bb1c8041d3e51989af"
+    },
+    {
+      "path": "assets/media/Volodin_75A6331-HDR-2-scaled-1206bd4d70.webp",
+      "bytes": 219840,
+      "sha256": "1cdd1941cff4de79ca655d8fadbbc3c01f2b994e19ba2733e54a577ee1801027"
+    },
+    {
+      "path": "assets/media/Volodin_75A6389-HDR-2-scaled-6f42eca1cd.webp",
+      "bytes": 244544,
+      "sha256": "b5973b7834a52a7157b2b5f47fe7225e8b65789d32810dd1e80e3d8abe627aef"
+    },
+    {
+      "path": "assets/media/Volodin_75A6626-2-scaled-c69ea3652b.webp",
+      "bytes": 209568,
+      "sha256": "afeb73f5d5058a8cffd8d9fed6af07ac8ecfa926588db7c6f2c3b735086edf58"
+    },
+    {
+      "path": "assets/media/Volodin_75A6645-2-scaled-3de8744871.webp",
+      "bytes": 140632,
+      "sha256": "0f73846a4f98ac7b0c1eff42e9c283f8a75af80a67deff19861c5a962d8d7ac7"
+    },
+    {
+      "path": "assets/media/Volodin_75A9016_1_11zon-scaled-7f9def94be.jpg",
+      "bytes": 652635,
+      "sha256": "fec49c87c9358956b21be80748db41f84c8819e6b4d6cc5c33df5a63a40e15d0"
+    },
+    {
+      "path": "assets/media/Winter20Garden20Suite20with20terrace20corner2-e6da499b16.jpg",
+      "bytes": 577610,
+      "sha256": "5baa3e50242b641facfa17d819b2acc48ae14bbcb21d159f2932a6683d2d6f99"
+    },
+    {
+      "path": "assets/media/Yandex-3a3ad2ecd8.svg",
+      "bytes": 341,
+      "sha256": "a664f1066b63e8cc0837ab657916e59fc812087962abda02ec0768c4b9ac9c28"
+    },
+    {
+      "path": "assets/media/ararat-park-hyatt-moscow-penthouse-living-roo-391d6012a1.jpg",
+      "bytes": 314918,
+      "sha256": "7e1e624a8420edc25c9a9ebfae5e90c35b5c92820ba1f6c95d610a0acc41b110"
+    },
+    {
+      "path": "assets/media/ararat-park-hyatt-moscow-penthouse-living-roo-6631f0037d.jpg",
+      "bytes": 206733,
+      "sha256": "3100f9cbacf1c67944b8d059226658677f5858f01d7515403d49e3830be6727b"
+    },
+    {
+      "path": "assets/media/ararat-park-hyatt-moscow-penthouse-living-roo-d8f1ae4a50.jpg",
+      "bytes": 255710,
+      "sha256": "0cbb9434720eddfcecedb02ecf4e579a39dde2135eed6f344dc3b59b9a97cc13"
+    },
+    {
+      "path": "assets/media/ararat-park-hyatt-moscow-winter-garden-batroo-9929241855.jpg",
+      "bytes": 234541,
+      "sha256": "37d0965fdc45394a32e6469acc106ddf1d439ccf5787e87dbc99fe3bef0a3ea5"
+    },
+    {
+      "path": "assets/media/calend-d-15e92675ef.svg",
+      "bytes": 505,
+      "sha256": "1a336eec4e3e778ae2ccb382e48d4ed69d6d76757283c9479207d03404e074dc"
+    },
+    {
+      "path": "assets/media/cropped-favicon-180x180-a860f5d30d.png",
+      "bytes": 2763,
+      "sha256": "0551b5d70effcf3e93b2ab79b0efe3b70109604ac6a7d10acf0fdcdc5e7ac6e4"
+    },
+    {
+      "path": "assets/media/cropped-favicon-192x192-9017881019.png",
+      "bytes": 3032,
+      "sha256": "79492dd0a384241fda439e968ce8f736fa672b69bc30768526c59c3fdf509838"
+    },
+    {
+      "path": "assets/media/cropped-favicon-32x32-bcf8685ebb.png",
+      "bytes": 346,
+      "sha256": "94e3961d00349c9e7fe80546fcd4cdb9499af0f16a02de037919edfbcf68941d"
+    },
+    {
+      "path": "assets/media/logo-mosph_white-1024x122-d1dd0cc2ed.png",
+      "bytes": 6878,
+      "sha256": "8be04bfd53f64080ad1dd3b2ab20a70f8fdf54d229e3f8d2f70025e66b967732"
+    },
+    {
+      "path": "assets/media/logo-mosph_white-1536x183-1b896b823a.png",
+      "bytes": 7620,
+      "sha256": "80445c2de408087e236b6f4439568465e5b8393c764178e4f91fea6b9cc823e9"
+    },
+    {
+      "path": "assets/media/logo-mosph_white-2048x244-fa7b74b88c.png",
+      "bytes": 9405,
+      "sha256": "30b76c869cde4e40352aebf63e2835f439fd6d201df7c2979fcc02fb66a3aa92"
+    },
+    {
+      "path": "assets/media/logo-mosph_white-300x36-fbeda255b5.png",
+      "bytes": 4943,
+      "sha256": "5857a7b978e9894005d76baae12c12efdc90a79bdb5721eeb9dc08092263a955"
+    },
+    {
+      "path": "assets/media/logo-mosph_white-768x91-8fa727c23d.png",
+      "bytes": 6014,
+      "sha256": "d3f14303881d0e13edcc9b12c4ed53165dc657236cd6654b2f6d9eef62641b6b"
+    },
+    {
+      "path": "city-booking-compact.css",
+      "bytes": 3711,
+      "sha256": "0edd6b1535ccaf4be39c13373f6dc305efdc5ef5b0e5d57ee9876884164a2c67"
+    },
+    {
+      "path": "city-booking-compact.js",
+      "bytes": 1669,
+      "sha256": "4326e496084abe5a0967b9084acc9bc6e7a137778bd2581100bfa1c7bc81780b"
+    },
+    {
+      "path": "city-booking-native.css",
+      "bytes": 1251,
+      "sha256": "33ba548500f86115a70b33ca91bf83a2bcff0c5e76ca58e3196b7650241776ca"
+    },
+    {
+      "path": "city-booking-native.js",
+      "bytes": 2259,
+      "sha256": "9f7ecfdf14e055b24383d9ab57ed1a2ad0a6b9803a16e21db089686d485ac9a6"
+    },
+    {
+      "path": "city-data.js",
+      "bytes": 5786,
+      "sha256": "6f11addf16697dea12a761e6b78ace93bf1a425209d396798ce8f824d9b60a11"
+    },
+    {
+      "path": "city-header.css",
+      "bytes": 10082,
+      "sha256": "ad24daed0157a2ee35bd35b7e7d5432295c6ab02606eaf1ab14eba48edd6e529"
+    },
+    {
+      "path": "city-location-map.css",
+      "bytes": 1681,
+      "sha256": "86afe188a7203c9db569f4b41fbd891c78b662831f494a138f97e77740793b68"
+    },
+    {
+      "path": "city-page.css",
+      "bytes": 17109,
+      "sha256": "d7798390df4ee07b195f2957e8536c048e63fd52e393a47ab71b6ba4d47e7ee1"
+    },
+    {
+      "path": "city-page.js",
+      "bytes": 10070,
+      "sha256": "b277238d2ca35f8d0ea9bffe5a9453bfd95da4d8f87ba239e3ebee635d8c3a45"
+    },
+    {
+      "path": "city-suite-fonts.css",
+      "bytes": 3322,
+      "sha256": "9fc8c2814c7463e3f5b0a169469fc897fddf73e5f3cbf978b9f84564f04f8fd6"
+    },
+    {
+      "path": "city-suites-base.css",
+      "bytes": 2347,
+      "sha256": "5ae680d7739d13b3318c5bcffdc5e4fdf664915c242fe8a8a6a30d706b2e3bb3"
+    },
+    {
+      "path": "city-suites-source.css",
+      "bytes": 18178,
+      "sha256": "28e3624bf36647fda62147f321f6833611e9b95f15162a54d05697403b0484f6"
+    },
+    {
+      "path": "city-suites.css",
+      "bytes": 3845,
+      "sha256": "7fa76ddfdcde545e238a215e9b7473f4c0916388117dc5a534041a1632f1c2b8"
+    },
+    {
+      "path": "city-suites.js",
+      "bytes": 3367,
+      "sha256": "4280d72f882570cd728116fd0403a853bc8ff26b6de50ee71920e0b6202bbd40"
+    },
+    {
+      "path": "fonts/ararat/montserrat-cyrillic.woff2",
+      "bytes": 23828,
+      "sha256": "a187b077090fe8ae3fd2d7496aabbeae604819c718a282e0afc92df72b450766"
+    },
+    {
+      "path": "fonts/ararat/montserrat-latin.woff2",
+      "bytes": 37956,
+      "sha256": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+    },
+    {
+      "path": "fonts/ararat/playfair-display-cyrillic.woff2",
+      "bytes": 21152,
+      "sha256": "c108681cba6a9820bff52f4a1a4a1d9edf356b347bd79b7c61e916028e8a8b54"
+    },
+    {
+      "path": "fonts/ararat/playfair-display-latin.woff2",
+      "bytes": 38404,
+      "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 116871,
+      "sha256": "96478ae3b01a676f628209a7d92d13d9931151e133b718afa5f20eb0ff504484"
+    },
+    {
+      "path": "site-shell.css",
+      "bytes": 48405,
+      "sha256": "188d29998bba69e8bb47a147e1abac1dc71fc4dc17fa02ddee6a6f03a7ecd030"
+    }
+  ],
+  "dynamic_local_resource": "city-booking-compact.css is injected into the TravelLine iframe by city-booking-compact.js.",
+  "online_dependencies": "Native TravelLine and explicit outbound videos/navigation require internet; no archived WordPress scripts are needed."
+}

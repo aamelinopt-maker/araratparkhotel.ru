@@ -1,0 +1,37 @@
+/* Source cards are kept intact. Only their outer row is fitted to this page. */
+.city-suites-source { font: 400 14px/1.6 Montserrat, Arial, Helvetica, sans-serif; color: var(--ararat-color-muted); }
+.city-suites-source .elementor-element-c78de13 { margin: 0 !important; }
+.city-suites-source .elementor-element-c78de13 > .elementor-container { width: 100%; max-width: 1100px; }
+.city-suites-source .elementor-widget { min-width: 0; margin-block-end: 0; }
+@media (min-width:1025px) { .city-suites-source .elementor-column.elementor-col-33 { width: 33.333333%; } }
+.city-suites-source .elementor-invisible { visibility: visible; }
+/* Same-size offline carousel, using the original gallery dimensions and icons. */
+.city-suites-source .city-suite-slider { position: relative; overflow: hidden; touch-action: pan-y; }
+.city-suites-source .swiper-wrapper { display: block; width: 100%; height: 100%; transform: none; }
+.city-suites-source .swiper-slide { width: 100%; height: 100%; overflow: hidden; }
+.city-suites-source .swiper-slide[hidden] { display: none !important; }
+.city-suites-source .swiper-slide > a { position: relative; display: block; width: 100%; height: 100%; }
+.city-suites-source .swiper-slide img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.city-suites-source .elementor-swiper-button { position: absolute; top: 50%; z-index: 1; display: inline-flex; width: auto; height: auto; min-height: 0; padding: 0; border: 0; background: transparent; box-shadow: none; cursor: pointer; transform: translateY(-50%); font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: 400; line-height: 1.6; text-align: start; }
+.city-suites-source .elementor-swiper-button-prev { left: 10px; right: auto; }
+.city-suites-source .elementor-swiper-button-next { right: 10px; left: auto; }
+.city-suites-source .elementor-swiper-button.swiper-button-disabled { opacity: .3; }
+.city-suites-source .elementor-swiper-button:focus-visible { outline: 1px solid var(--ararat-color-heading); outline-offset: 2px; }
+.city-suites-source .city-suite-play { position: absolute; inset: 0; display: grid; place-items: center; color: var(--ararat-color-inverse); }
+.city-suites-source .city-suite-play svg { width: 56px; height: 56px; }
+/* Original TravelLine price typography; values are a saved source snapshot. */
+.city-suites-source .tl-price-wrap { font-family: Raleway, sans-serif; font-style: normal; font-weight: 400; font-size: 25.2px; line-height: 30px; color: var(--ararat-color-heading); }
+.city-suites-source .tl-price { font-weight: 700; font-family: Arial, sans-serif; }
+.city-suites-source .tl-price-date { font-family: Raleway, sans-serif; font-style: normal; font-weight: 400; font-size: 12px; line-height: 14px; color: var(--ararat-color-heading); }
+@media (max-width:767px) {
+  .city-suites-source .tl-price-wrap { text-align: center; }
+  .city-suites-source .tl-price-date { text-align: center; display: block; }
+}
+/* Original third-card pagination, with accessible buttons using the same dot geometry. */
+.city-suites-source .swiper-pagination { position: absolute; bottom: 5px; left: 0; width: 100%; text-align: center; transform: translate3d(0,0,0); z-index: 2; }
+.city-suites-source .swiper-pagination .swiper-pagination-bullet { display: inline-block; width: 6px; height: 6px; min-height: 0; padding: 0; margin: 0 6px; border: 0; border-radius: 50%; background: #000; opacity: .2; box-shadow: none; cursor: pointer; vertical-align: baseline; }
+.city-suites-source .swiper-pagination .swiper-pagination-bullet-active { background: var(--ararat-color-inverse); opacity: 1; }
+/* Fit descriptions into narrow cards, retaining their source font and 1em side margins. */
+@media (max-width:1024px) {
+  .city-suites-source .elementor-widget-text-editor > .elementor-widget-container { max-width: calc(100% - 2em); }
+}

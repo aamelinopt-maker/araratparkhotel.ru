@@ -1,0 +1,24 @@
+/* Original Elementor button base, scoped to the transferred suite cards. */
+.city-suites-source .elementor-align-center{text-align:center}
+.city-suites-source .elementor-align-right{text-align:right}
+.city-suites-source .elementor-align-left{text-align:left}
+.city-suites-source .elementor-button{background-color:#69727d;border-radius:3px;color:#fff;display:inline-block;fill:#fff;font-size:15px;line-height:1;padding:12px 24px;text-align:center;transition:all .3s}
+.city-suites-source .elementor-button:focus,.city-suites-source .elementor-button:hover,.city-suites-source .elementor-button:visited{color:#fff}
+.city-suites-source .elementor-button-content-wrapper{display:flex;flex-direction:row;gap:5px;justify-content:center}
+.city-suites-source .elementor-button-icon{align-items:center;display:flex}
+.city-suites-source .elementor-button-icon svg{height:auto;width:1em}
+.city-suites-source .elementor-button-icon .e-font-icon-svg{height:1em}
+.city-suites-source .elementor-button-text{display:inline-block}
+.city-suites-source .eicon-chevron-left:before{content:"\e87e"}
+.city-suites-source .eicon-chevron-right:before{content:"\e87d"}
+.city-suites-source .eicon-play:before{content:"\e89d"}
+
+@font-face { font-family: eicons; src: url("assets/fonts/eicons-1828205216.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Font Awesome 5 Free"; src: url("assets/fonts/fa-solid-900-16bcd2ff1d.woff2") format("woff2"); font-weight: 900; font-style: normal; }
+.city-suites-source [class*=" eicon-"], .city-suites-source [class^=eicon] { display:inline-block; font-family:eicons; font-size:inherit; font-weight:400; font-style:normal; font-variant:normal; line-height:1; text-rendering:auto; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+.city-suites-source .fas { font-family:"Font Awesome 5 Free"; font-weight:900; -webkit-font-smoothing:antialiased; display:inline-block; font-style:normal; font-variant:normal; text-rendering:auto; line-height:1; }
+.city-suites-source .fa-angle-right:before { content:"\f105"; }
+.city-suites-source .elementor-column .elementor-spacer-inner { height:var(--spacer-size); }
+
+.city-suites-source .elementor-align-left { text-align: left; }
+@media (max-width:767px) { .city-suites-source .elementor-mobile-align-center { text-align: center; } }

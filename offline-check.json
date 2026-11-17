@@ -1,0 +1,408 @@
+{
+  "entry": "index.html",
+  "source": "https://araratparkhotel.ru/centr-goroda/",
+  "scope": "Autonomous preview cleaned; live website not modified.",
+  "runtime_file_count": 80,
+  "runtime_bytes": 9371245,
+  "before_bytes": 71718020,
+  "archived_file_count": 296,
+  "unused_css_selectors_removed": 16,
+  "unused_font_faces_removed": 80,
+  "body_html_unchanged": true,
+  "pixel_identical_comparisons": 20,
+  "reference_files_unchanged": 194,
+  "offline_checks": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "faq": 10,
+      "cards": 3,
+      "anchors": [],
+      "fonts": [
+        {
+          "family": "woodmart-font",
+          "weight": "normal"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "eicons",
+          "weight": "400"
+        },
+        {
+          "family": "Font Awesome 5 Free",
+          "weight": "900"
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "faq": 10,
+      "cards": 3,
+      "anchors": [],
+      "fonts": [
+        {
+          "family": "woodmart-font",
+          "weight": "normal"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "eicons",
+          "weight": "400"
+        },
+        {
+          "family": "Font Awesome 5 Free",
+          "weight": "900"
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "faq": 10,
+      "cards": 3,
+      "anchors": [],
+      "fonts": [
+        {
+          "family": "woodmart-font",
+          "weight": "normal"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "eicons",
+          "weight": "400"
+        },
+        {
+          "family": "Font Awesome 5 Free",
+          "weight": "900"
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "faq": 10,
+      "cards": 3,
+      "anchors": [],
+      "fonts": [
+        {
+          "family": "woodmart-font",
+          "weight": "normal"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "eicons",
+          "weight": "400"
+        },
+        {
+          "family": "Font Awesome 5 Free",
+          "weight": "900"
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "faq": 10,
+      "cards": 3,
+      "anchors": [],
+      "fonts": [
+        {
+          "family": "woodmart-font",
+          "weight": "normal"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Montserrat",
+          "weight": "400 600"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Playfair Display",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "300"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "Raleway",
+          "weight": "400"
+        },
+        {
+          "family": "eicons",
+          "weight": "400"
+        },
+        {
+          "family": "Font Awesome 5 Free",
+          "weight": "900"
+        }
+      ],
+      "errors": [],
+      "failed": []
+    }
+  ],
+  "online_checks": [
+    {
+      "width": 1440,
+      "live": true,
+      "outage": false,
+      "calendar": true,
+      "compact": true,
+      "overflow": false,
+      "guests": true,
+      "missing": []
+    },
+    {
+      "width": 390,
+      "live": true,
+      "outage": false,
+      "calendar": true,
+      "compact": true,
+      "overflow": false,
+      "guests": true,
+      "missing": []
+    }
+  ],
+  "static_check": {
+    "result": "PASS",
+    "resolved_references": 117,
+    "html_css_files": 15
+  },
+  "forms": {
+    "local_search": "demo; validates and opens local dialog; no booking submission",
+    "local_dialog": "demo; no availability request or booking creation",
+    "native_travelline": "Connected service; calendar and guest picker checked. Payment and actual booking completion not tested."
+  },
+  "migration_requirements": {
+    "instruction": "Передача вебмастеру/ИНСТРУКЦИЯ-ДЛЯ-CODEX.txt",
+    "booking": "Reuse from another working page of the live site; do not rebuild.",
+    "shared_template": "Preserve header, footer and shared components.",
+    "cards": "On the server select exactly three cheapest distinct categories from the live general room catalog. Local suite examples are not the final production selection.",
+    "submissions": "Use real existing handlers; verify data receipt, do not publish demo submit handlers as working forms."
+  },
+  "limitations": [
+    "Browser tests: Chromium/Linux. Safari, Firefox, Windows and physical devices were not separately tested.",
+    "No server publication, production payments, completed bookings or email delivery tests were performed."
+  ],
+  "runtime_inventory": "Передача вебмастеру/Зависимости-страницы.json",
+  "file_sha256": {
+    "ararat-colors.css": "21caac0490ffbab0034d44cbf5dc009ac32e64edffb73d96d1c9f10c6d026fcb",
+    "ararat-fonts.css": "51a1b64330ce1acdd3ff970e1895501a1b591e600de5511fa367b6860b42bc8e",
+    "ararat-spacing.css": "b465f6e1dcdaebdc4d250a23dbd441cace850449bbbfaa9d482e079aff001195",
+    "ararat-typography.css": "23abd2a30eb4ab8b4f95522c18b29dc59e005e0bd62c50f5a8a06159738f8019",
+    "city-booking-compact.css": "0edd6b1535ccaf4be39c13373f6dc305efdc5ef5b0e5d57ee9876884164a2c67",
+    "city-booking-compact.js": "4326e496084abe5a0967b9084acc9bc6e7a137778bd2581100bfa1c7bc81780b",
+    "city-booking-native.css": "33ba548500f86115a70b33ca91bf83a2bcff0c5e76ca58e3196b7650241776ca",
+    "city-booking-native.js": "9f7ecfdf14e055b24383d9ab57ed1a2ad0a6b9803a16e21db089686d485ac9a6",
+    "city-data.js": "6f11addf16697dea12a761e6b78ace93bf1a425209d396798ce8f824d9b60a11",
+    "city-header.css": "ad24daed0157a2ee35bd35b7e7d5432295c6ab02606eaf1ab14eba48edd6e529",
+    "city-location-map.css": "86afe188a7203c9db569f4b41fbd891c78b662831f494a138f97e77740793b68",
+    "city-page.css": "d7798390df4ee07b195f2957e8536c048e63fd52e393a47ab71b6ba4d47e7ee1",
+    "city-page.js": "b277238d2ca35f8d0ea9bffe5a9453bfd95da4d8f87ba239e3ebee635d8c3a45",
+    "city-suite-fonts.css": "9fc8c2814c7463e3f5b0a169469fc897fddf73e5f3cbf978b9f84564f04f8fd6",
+    "city-suites-base.css": "5ae680d7739d13b3318c5bcffdc5e4fdf664915c242fe8a8a6a30d706b2e3bb3",
+    "city-suites-source.css": "28e3624bf36647fda62147f321f6833611e9b95f15162a54d05697403b0484f6",
+    "city-suites.css": "7fa76ddfdcde545e238a215e9b7473f4c0916388117dc5a534041a1632f1c2b8",
+    "city-suites.js": "4280d72f882570cd728116fd0403a853bc8ff26b6de50ee71920e0b6202bbd40",
+    "index.html": "96478ae3b01a676f628209a7d92d13d9931151e133b718afa5f20eb0ff504484",
+    "site-shell.css": "188d29998bba69e8bb47a147e1abac1dc71fc4dc17fa02ddee6a6f03a7ecd030"
+  },
+  "backup_folders_deleted_by_user_request": [
+    "before",
+    "removed"
+  ],
+  "publication": {
+    "platform": "GitHub Pages",
+    "repository": "aamelinopt-maker/araratparkhotel.ru",
+    "preview_url": "https://aamelinopt-maker.github.io/araratparkhotel.ru/",
+    "robots": "noindex, follow",
+    "live_hotel_site_unchanged": true
+  }
+}

@@ -1,0 +1,39 @@
+/* Общая компоновка поисковой формы; цвета, фон и всплывающие окна задаёт TravelLine. */
+@media (min-width:1050px) {
+ html.ararat-booking-frame body .sfl-container .sf-wrapper { flex-direction:row; align-items:center; gap:16px; padding:24px 0; }
+ html.ararat-booking-frame body .sfl-container .sf-top-block { flex:0 0 260px; width:260px; margin:0; }
+ html.ararat-booking-frame body .sfl-container .sf-top-block-1 { display:block; margin-top:6px; }
+ html.ararat-booking-frame body .sfl-container .sf-top-block-2 { display:none; }
+ html.ararat-booking-frame body .sfl-container .sf-controls-wrapper { display:flex; flex-direction:row; flex-wrap:nowrap; align-items:center; justify-content:space-between; flex:1 1 0; min-width:0; margin:0; gap:16px; }
+ html.ararat-booking-frame body .sfl-container .sf-controls-wrapper > * { margin:0; min-width:0; }
+ html.ararat-booking-frame body .sfl-container .sf-arrival-date-container,
+ html.ararat-booking-frame body .sfl-container .sf-departure-date-container { flex:1 1 0; width:0; min-width:0; height:51px; }
+ html.ararat-booking-frame body .sfl-container .sf-extra-fields-container { flex:1.25 1 0; width:0; min-width:0; }
+ html.ararat-booking-frame body .sfl-container .sf-extra-fields-container .sf-field-container { min-width:0; height:51px; }
+ html.ararat-booking-frame body .sfl-container .sf-submit-button-container { flex:1 1 0; width:0; min-width:0; height:51px; }
+ html.ararat-booking-frame body .sfl-container .sfl-submit-button { height:51px; min-width:0; padding:0 12px; }
+ html.ararat-booking-frame body .sfl-container .sf-auth-button-container { flex:0 0 42px; }
+ html.ararat-booking-frame body .sfl-container .sf-auth-button { height:51px; }
+ html.ararat-booking-frame body .sfl-container .sf-auth-button-label { display:none; }
+ html.ararat-booking-frame body .sfl-container .sfl-date-control,
+ html.ararat-booking-frame body .sfl-container .sfl-guests-input { height:51px; }
+}
+/* Сетка задаётся и при сужении уже открытого окна: состояние сервиса может
+   сохранять первоначальную широкую компоновку до следующей загрузки. */
+@media (max-width:1049px) {
+ html.ararat-booking-frame body .sfl-container .sf-wrapper { flex-direction:column; align-items:stretch; padding:24px 0; }
+ html.ararat-booking-frame body .sfl-container .sf-top-block { flex:0 0 auto; width:auto; margin:0; }
+ html.ararat-booking-frame body .sfl-container .sf-top-block-1 { display:none; }
+ html.ararat-booking-frame body .sfl-container .sf-top-block-2 { display:block; margin-top:6px; }
+ html.ararat-booking-frame body .sfl-container .sf-controls-wrapper { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:18px; }
+ html.ararat-booking-frame body .sfl-container .sf-controls-wrapper > * { width:auto; min-width:0; margin:0; }
+ html.ararat-booking-frame body .sfl-container .sf-extra-fields-container,
+ html.ararat-booking-frame body .sfl-container .sf-extra-fields-container .sf-field-container { width:100%; min-width:0; margin:0; }
+ html.ararat-booking-frame body .sfl-container .sf-submit-button-container { width:100%; min-width:0; margin:0; }
+ html.ararat-booking-frame body .sfl-container .sf-auth-button-container { grid-column:1 / -1; }
+ html.ararat-booking-frame body .sfl-container .sf-auth-button { width:100%; }
+ html.ararat-booking-frame body .sfl-container .sf-auth-button-label { display:inline; margin-left:9px; }
+}
+@media (max-width:599px) {
+ html.ararat-booking-frame body .sfl-container .sf-controls-wrapper { grid-template-columns:minmax(0,1fr); }
+}

@@ -1,0 +1,13 @@
+/* Source TravelLine container dimensions. Local fallback stays available while loading/offline. */
+.city-page .city-booking-native { position: relative; padding: 0; min-height: 99px; background: var(--ararat-color-dark); }
+.city-booking-live { max-width: 1200px; margin: 0 auto; padding: 0 30px; visibility: hidden; position: absolute; width: 100%; left: 0; right: 0; pointer-events: none; }
+.city-booking-native.has-live-booking .city-booking-live { position: relative; visibility: visible; pointer-events: auto; }
+.city-booking-native.has-live-booking > #city-search { display: none; }
+.city-booking-native:not(.has-live-booking) > #city-search { min-height: 99px; padding-block: 20px; }
+.city-booking-live iframe { display: block; border: 0; }
+@media(max-width:1145px){.city-booking-live{padding-inline:42px}}
+@media(max-width:1000px){.city-booking-live{padding-inline:30px}}
+/* Original block-search--main placement from the live page. */
+.city-page .city-booking-native { margin-top: -92px; background: rgba(0,0,0,.15); z-index: 3; }
+@media (max-width:1145px) { .city-page .city-booking-native { margin-top: 0; background: #000000; } }
+@media (max-height:650px) { .city-page .city-booking-native { margin-top: 0; background: rgba(0,0,0,.3); } }

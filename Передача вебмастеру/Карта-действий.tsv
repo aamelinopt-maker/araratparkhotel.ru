@@ -1,0 +1,62 @@
+Элемент	Цель	Поведение	Демонстрационный room-id
+Расположение	#location-map	Якорь на этой странице	
+Подъезд и трансфер	https://araratparkhotel.ru/kontakty/	Переход	
+Пеший маршрут: Большой театр	https://yandex.ru/maps/?mode=routes&rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%9D%D0%B5%D0%B3%D0%BB%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C+4~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9+%D1%82%D0%B5%D0%B0%D1%82%D1%80%2C+%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F+%D1%81%D1%86%D0%B5%D0%BD%D0%B0%2C+%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F+%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%2C+1&rtt=pd	Пеший маршрут в новой вкладке	
+Пеший маршрут: ЦУМ	https://yandex.ru/maps/?mode=routes&rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%9D%D0%B5%D0%B3%D0%BB%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C+4~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%A6%D0%A3%D0%9C%2C+%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%2C+2&rtt=pd	Пеший маршрут в новой вкладке	
+Пеший маршрут: Центральный детский магазин	https://yandex.ru/maps/?mode=routes&rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%9D%D0%B5%D0%B3%D0%BB%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C+4~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9+%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%2C+%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C+5%2F1&rtt=pd	Пеший маршрут в новой вкладке	
+Пеший маршрут: Красная площадь и ГУМ	https://yandex.ru/maps/?mode=routes&rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%9D%D0%B5%D0%B3%D0%BB%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C+4~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%93%D0%A3%D0%9C%2C+%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F+%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C%2C+3&rtt=pd	Пеший маршрут в новой вкладке	
+Пеший маршрут: Московский Кремль	https://yandex.ru/maps/?mode=routes&rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%9D%D0%B5%D0%B3%D0%BB%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C+4~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%9A%D1%83%D1%82%D0%B0%D1%84%D1%8C%D1%8F+%D0%B1%D0%B0%D1%88%D0%BD%D1%8F&rtt=pd	Пеший маршрут в новой вкладке	
+Пеший маршрут: Метро рядом	https://yandex.ru/maps/?mode=routes&rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%9D%D0%B5%D0%B3%D0%BB%D0%B8%D0%BD%D0%BD%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C+4~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D0%BC%D0%B5%D1%82%D1%80%D0%BE+%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BA%D0%B8%D0%B9+%D0%9C%D0%BE%D1%81%D1%82&rtt=pd	Пеший маршрут в новой вкладке	
+Ресторан-бар «Консерватория» ↗	https://araratparkhotel.ru/panoramnyj-restoran-konservatoriya/	Переход	
+Гид по достопримечательностям ↗	https://araratparkhotel.ru/dostoprimechatelnosti-moskvy/	Переход	
+Залы для встреч и мероприятий ↗	https://araratparkhotel.ru/zaly-dlya-meropriyatij/	Переход	
+Подобрать номер для поездки ↓	#rooms	Якорь на этой странице	
+Открыть фото: Президентский люкс пентхаус	assets/media/Ararat_Parh_Hyatt_Moscow_Penthouse_Living_Bed-e784797d14.webp	Локальная галерея	
+Смотреть видео: Президентский люкс пентхаус (YouTube)	https://www.youtube.com/embed/uBHI4HJLOgs?feature=oembed&autoplay=1&rel=0&controls=0	Видео с интернетом	
+Открыть фото: Президентский люкс пентхаус	assets/media/6Q3A7980_done-ff129043ee.webp	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/Volodin_75A6331-HDR-2-scaled-1206bd4d70.webp	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/Volodin_75A6645-2-scaled-3de8744871.webp	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/ararat-park-hyatt-moscow-penthouse-living-roo-391d6012a1.jpg	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/ararat-park-hyatt-moscow-penthouse-living-roo-d8f1ae4a50.jpg	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/ararat-park-hyatt-moscow-penthouse-living-roo-6631f0037d.jpg	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/Volodin_75A6109-HDR-2-2-scaled-3eb5bcd4ba.webp	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/Volodin_75A6389-HDR-2-scaled-6f42eca1cd.webp	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/Volodin_75A6099-HDR-2-2-scaled-f45d8adfe0.webp	Локальная галерея	
+Открыть фото: Президентский люкс пентхаус	assets/media/Volodin_75A6626-2-scaled-c69ea3652b.webp	Локальная галерея	
+Президентский люкс пентхаус	https://araratparkhotel.ru/nomera-i-lyuksy/lyuks/lyuks-penthaus/	Переход	
+Самая выгодная цена на 17.11.2026	https://araratparkhotel.ru/centr-goroda/?tl-booking-open=true&room-type=178207	Демо-диалог; на сервере заменить штатным бронированием правильной категории	178207
+Забронировать	https://araratparkhotel.ru/centr-goroda/?tl-booking-open=true&room-type=178207	Демо-диалог; на сервере заменить штатным бронированием правильной категории	178207
+Открыть фото: люкс зимний сад с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-3fa2dd9cb4.webp	Локальная галерея	
+Смотреть видео: люкс зимний сад с террасой (YouTube)	https://www.youtube.com/embed/2Tt7dY_aPfk?feature=oembed&autoplay=1&rel=0&controls=0	Видео с интернетом	
+Открыть фото: люкс зимний сад с террасой	assets/media/Volodin_75A9016_1_11zon-scaled-7f9def94be.jpg	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-de44f0f415.webp	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-578fa2cc5a.webp	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-Bedroo-6d089e0eae.jpg	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-Bathro-92d17be65b.webp	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-f0552a59f7.webp	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Winter-Garden-With-T-948b38dc32.webp	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/Winter20Garden20Suite20with20terrace20corner2-e6da499b16.jpg	Локальная галерея	
+Открыть фото: люкс зимний сад с террасой	assets/media/ararat-park-hyatt-moscow-winter-garden-batroo-9929241855.jpg	Локальная галерея	
+люкс зимний сад с террасой	https://araratparkhotel.ru/nomera-i-lyuksy/lyuks/lyuks-zimnij-sad-s-terrasoj/	Переход	
+Самая выгодная цена на 17.11.2026	https://araratparkhotel.ru/centr-goroda/?tl-booking-open=true&room-type=178205	Демо-диалог; на сервере заменить штатным бронированием правильной категории	178205
+Забронировать	https://araratparkhotel.ru/centr-goroda/?tl-booking-open=true&room-type=178205	Демо-диалог; на сервере заменить штатным бронированием правильной категории	178205
+Открыть фото: парк люкс с террасой	assets/media/Park-Terrace-Suite-View-2_3_11zon-24a3050186.jpg	Локальная галерея	
+Открыть фото: парк люкс с террасой	assets/media/Park-Suite_2_11zon-d5fbf3c687.jpg	Локальная галерея	
+Открыть фото: парк люкс с террасой	assets/media/Volodin_75A0505-HDR_6_11zon_11zon-scaled-6f79e5f68c.jpg	Локальная галерея	
+Открыть фото: парк люкс с террасой	assets/media/Park-Suite-5_3_11zon_11zon-1-scaled-c4c1b5451b.jpg	Локальная галерея	
+Открыть фото: парк люкс с террасой	assets/media/Volodin_75A0729_7_11zon_11zon-scaled-debacc818a.jpg	Локальная галерея	
+Открыть фото: парк люкс с террасой	assets/media/Ararat-Park-Hyatt-Moscow-Park-Suite-Terrace-2-1aa7a1f580.webp	Локальная галерея	
+парк люкс с террасой	https://araratparkhotel.ru/nomera-i-lyuksy/lyuks/park-lyuks-s-terrasoj/	Переход	
+Самая выгодная цена на 17.11.2026	https://araratparkhotel.ru/centr-goroda/?tl-booking-open=true&room-type=178202	Демо-диалог; на сервере заменить штатным бронированием правильной категории	178202
+Забронировать	https://araratparkhotel.ru/centr-goroda/?tl-booking-open=true&room-type=178202	Демо-диалог; на сервере заменить штатным бронированием правильной категории	178202
+Все номера и люксы	https://araratparkhotel.ru/nomera-i-lyuksy/	Переход	
+Специальные предложения ↗	https://araratparkhotel.ru/specialnye-predlozheniya/	Переход	
+Программа лояльности ↗	https://araratparkhotel.ru/programma-loyalnosti/	Переход	
+Фитнес-клуб Quantum	https://araratparkhotel.ru/fitnes-klub/	Переход	
+Спа-процедуры	https://araratparkhotel.ru/spa-procedury/	Переход	
+Выбрать даты	#booking	Якорь на этой странице	
++7 495 783 1234	tel:+74957831234	Телефонный вызов	
+Как добраться и заказать трансфер	https://araratparkhotel.ru/kontakty/	Переход	
+люкс «Зимний сад»	https://araratparkhotel.ru/nomera-i-lyuksy/lyuks/lyuks-zimnij-sad/	Переход	
+Выбрать даты	#booking	Якорь на этой странице	
+reservation@araratph.ru	mailto:reservation@araratph.ru	Почтовый клиент; не веб-отправка	
