@@ -1,0 +1,253 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Hotel",
+      "@id": "https://araratparkhotel.ru/#hotel",
+      "name": "Арарат Парк Хаятт Москва",
+      "url": "https://araratparkhotel.ru/",
+      "telephone": "+74957831234",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Неглинная улица, 4",
+        "addressLocality": "Москва",
+        "postalCode": "109012",
+        "addressCountry": "RU"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://araratparkhotel.ru/#website",
+      "url": "https://araratparkhotel.ru/",
+      "name": "Арарат Парк Хаятт Москва",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://araratparkhotel.ru/restorany-v-otele/#primaryimage",
+      "url": "https://araratparkhotel.ru/wp-content/uploads/ararat-media-20261210/images/b178dd80c6dac01d43b7-1280.webp",
+      "contentUrl": "https://araratparkhotel.ru/wp-content/uploads/ararat-media-20261210/images/b178dd80c6dac01d43b7-1280.webp",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://araratparkhotel.ru/restorany-v-otele/#webpage",
+      "url": "https://araratparkhotel.ru/restorany-v-otele/",
+      "name": "Рестораны в отеле Арарат Парк Хаятт Москва — меню",
+      "description": "Рестораны и бары отеля Арарат Парк Хаятт Москва: Консерватория, Кафе Арарат, Парк и Неглинка. Меню, часы работы и бронирование столика.",
+      "inLanguage": "ru-RU",
+      "isPartOf": {
+        "@id": "https://araratparkhotel.ru/#website"
+      },
+      "about": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "mainEntity": {
+        "@id": "https://araratparkhotel.ru/restorany-v-otele/#restaurants"
+      },
+      "breadcrumb": {
+        "@id": "https://araratparkhotel.ru/restorany-v-otele/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://araratparkhotel.ru/restorany-v-otele/#primaryimage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://araratparkhotel.ru/restorany-v-otele/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://araratparkhotel.ru/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Рестораны",
+          "item": "https://araratparkhotel.ru/restorany-v-otele/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://araratparkhotel.ru/restorany-v-otele/#restaurants",
+      "name": "Рестораны и бары отеля",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://araratparkhotel.ru/panoramnyj-restoran-konservatoriya/#restaurant"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://araratparkhotel.ru/armyanskij-restoran-kafe-ararat/#restaurant"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://araratparkhotel.ru/restorany-v-otele/#park"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://araratparkhotel.ru/restorany-v-otele/#neglinka"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Restaurant",
+      "@id": "https://araratparkhotel.ru/panoramnyj-restoran-konservatoriya/#restaurant",
+      "name": "Консерватория",
+      "url": "https://araratparkhotel.ru/panoramnyj-restoran-konservatoriya/",
+      "telephone": "+74957831298",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Неглинная улица, 4",
+        "addressLocality": "Москва",
+        "postalCode": "109012",
+        "addressCountry": "RU"
+      },
+      "parentOrganization": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "servesCuisine": "Международная кухня",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "12:00",
+        "closes": "00:00"
+      },
+      "hasMenu": [
+        "https://araratparkhotel.ru/wp-content/uploads/2026/10/csb-rus-fall-winter-26-27.pdf",
+        "https://araratparkhotel.ru/wp-content/uploads/2026/10/bar-menu-csb-fall-winter-26-27.pdf"
+      ],
+      "containedInPlace": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "image": "https://araratparkhotel.ru/wp-content/uploads/ararat-media-20261210/images/b178dd80c6dac01d43b7-1280.webp"
+    },
+    {
+      "@type": "Restaurant",
+      "@id": "https://araratparkhotel.ru/armyanskij-restoran-kafe-ararat/#restaurant",
+      "name": "Кафе Арарат",
+      "url": "https://araratparkhotel.ru/armyanskij-restoran-kafe-ararat/",
+      "telephone": "+74957831299",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Неглинная улица, 4",
+        "addressLocality": "Москва",
+        "postalCode": "109012",
+        "addressCountry": "RU"
+      },
+      "parentOrganization": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "servesCuisine": "Армянская кухня",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "13:00",
+        "closes": "23:00"
+      },
+      "hasMenu": [
+        "https://araratparkhotel.ru/wp-content/uploads/2026/10/menu-arm-rus_95x295_29-12-2025.pdf",
+        "https://araratparkhotel.ru/wp-content/uploads/2025/12/cafe-ararat_wine-list-1.pdf"
+      ],
+      "containedInPlace": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "image": "https://araratparkhotel.ru/wp-content/uploads/ararat-media-20261210/images/7ca999e603304a74d909-1280.webp"
+    },
+    {
+      "@type": "Restaurant",
+      "@id": "https://araratparkhotel.ru/restorany-v-otele/#park",
+      "name": "Парк",
+      "url": "https://araratparkhotel.ru/restorany-v-otele/#park",
+      "telephone": "+74957831234",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Неглинная улица, 4",
+        "addressLocality": "Москва",
+        "postalCode": "109012",
+        "addressCountry": "RU"
+      },
+      "parentOrganization": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "hasMenu": "https://araratparkhotel.ru/wp-content/uploads/2026/07/breakfast-menu_the-park_rus.pdf",
+      "containedInPlace": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "image": "https://araratparkhotel.ru/wp-content/uploads/ararat-media-20261210/images/32121dd0c421f599724a-1280.webp"
+    },
+    {
+      "@type": "BarOrPub",
+      "@id": "https://araratparkhotel.ru/restorany-v-otele/#neglinka",
+      "name": "Неглинка",
+      "url": "https://araratparkhotel.ru/restorany-v-otele/#neglinka",
+      "telephone": "+74957831234",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Неглинная улица, 4",
+        "addressLocality": "Москва",
+        "postalCode": "109012",
+        "addressCountry": "RU"
+      },
+      "parentOrganization": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "servesCuisine": "Европейская кухня",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      "hasMenu": "https://araratparkhotel.ru/wp-content/uploads/2025/12/neglinka-lounge_menu_ru.pdf",
+      "containedInPlace": {
+        "@id": "https://araratparkhotel.ru/#hotel"
+      },
+      "image": "https://araratparkhotel.ru/wp-content/uploads/ararat-media-20261210/images/338dc2f7880746c3d88c-1280.webp"
+    }
+  ]
+}

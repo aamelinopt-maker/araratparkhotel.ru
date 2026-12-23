@@ -1,0 +1,118 @@
+{
+  "intro": "Рестораны и бары пятизвёздочного отеля «Арарат Парк Хаятт Москва» находятся на Неглинной улице, 4, рядом с Большим театром.",
+  "intro_source": {
+    "url": "https://araratparkhotel.ru/restorany-v-otele/",
+    "facts": [
+      "пятизвёздочный отель: официальный блок услуг",
+      "Неглинная улица, 4: контакты отеля",
+      "рядом с Большим театром: местоположение и описание панорамы"
+    ]
+  },
+  "menu_previews": {
+    "conservatory": "В меню — поздний завтрак, паста, ризотто и десерты.",
+    "cafe-ararat": "В меню — каурма, домашняя аришта и гата.",
+    "park": "На завтрак — каши, сырники, панкейки и шакшука.",
+    "neglinka": "В меню — сэндвичи, горячие блюда и десерты."
+  },
+  "menu_sources": [
+    {
+      "venue": "conservatory",
+      "source_url": "https://araratparkhotel.ru/wp-content/uploads/2026/10/csb-rus-fall-winter-26-27.pdf",
+      "local_pdf": "Рестораны/assets/73620fd73846a3a9c8b2.pdf",
+      "status": 200,
+      "same_as_local": true,
+      "sha256": "8e0652bec4f6f7696892bb7a05d27e0414b1fea118853842d8a4ac8a67ebaf0d",
+      "confirmed_terms": [
+        {
+          "term": "поздний завтрак",
+          "page": 2
+        },
+        {
+          "term": "паста",
+          "page": 8
+        },
+        {
+          "term": "ризотто",
+          "page": 8
+        },
+        {
+          "term": "десерты",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "venue": "cafe-ararat",
+      "source_url": "https://araratparkhotel.ru/wp-content/uploads/2026/10/menu-arm-rus_95x295_29-12-2025.pdf",
+      "local_pdf": "Рестораны/assets/63b6e3bdbb2af41489fd.pdf",
+      "status": 200,
+      "same_as_local": true,
+      "sha256": "90270858b2d9527d1eb98e8f628d494bb709bd1d1223d1ff6bf3cda7c986c119",
+      "confirmed_terms": [
+        {
+          "term": "каурма",
+          "page": 1
+        },
+        {
+          "term": "аришта",
+          "page": 1
+        },
+        {
+          "term": "гата",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "venue": "park",
+      "source_url": "https://araratparkhotel.ru/wp-content/uploads/2026/07/breakfast-menu_the-park_rus.pdf",
+      "local_pdf": "Рестораны/assets/bd1d506830c752448cbb.pdf",
+      "status": 200,
+      "same_as_local": true,
+      "sha256": "550e0f50824dd14a0e86d06cefc370554a04390aa87cc4c9e913db9d6d3709b5",
+      "confirmed_terms": [
+        {
+          "term": "каша",
+          "page": 1
+        },
+        {
+          "term": "сырники",
+          "page": 1
+        },
+        {
+          "term": "панкейки",
+          "page": 1
+        },
+        {
+          "term": "шакшука",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "venue": "neglinka",
+      "source_url": "https://araratparkhotel.ru/wp-content/uploads/2025/12/neglinka-lounge_menu_ru.pdf",
+      "local_pdf": "Рестораны/assets/e4fdb4919e2ea86bb7fd.pdf",
+      "status": 200,
+      "same_as_local": true,
+      "sha256": "2b3c0e8a3501c19f083175a3ce23177e71ac848c3e7aa2a9136c6593355efd97",
+      "confirmed_terms": [
+        {
+          "term": "сэндвичи",
+          "page": 2
+        },
+        {
+          "term": "горячие блюда",
+          "page": 3
+        },
+        {
+          "term": "десерты",
+          "page": 4
+        }
+      ]
+    }
+  ],
+  "title_before": "Рестораны в отеле в центре Москвы — Арарат Парк Хаятт",
+  "title_after": "Рестораны в отеле Арарат Парк Хаятт Москва — меню",
+  "constraints": "Preserve original descriptions with three spelling corrections; no exact-query list, invented claims, new prices or unverified guest policies."
+}

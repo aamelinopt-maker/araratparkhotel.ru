@@ -1,0 +1,19 @@
+/* Verified against the live Conservatory page, 2026-10-23.
+   Sources and selectors: design-system/ararat-colors.md. */
+:root {
+  --ararat-color-heading: #C1A98F;
+  --ararat-color-accent: #A29061;
+  --ararat-color-text: #000000;
+  --ararat-color-menu-text: #484848;
+  --ararat-color-muted: #777777;
+  --ararat-color-hero-muted: #7C7C7C;
+  --ararat-color-hero-overlay: #12121299;
+  --ararat-color-title: #242424;
+  --ararat-color-surface: #FFFFFF;
+  --ararat-color-inverse: #FFFFFF;
+  --ararat-color-dark: #1B1B1B;
+  --ararat-color-border: rgba(119, 119, 119, .2);
+  --ararat-color-table-border: #E6E6E6;
+  --ararat-color-control: #333333;
+  --ararat-color-control-muted: #BBBBBB;
+}

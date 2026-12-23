@@ -1,0 +1,161 @@
+/* Restaurant page in the approved Ararat design system.
+   Unslop craft review: Damir Sokolovsky (@heydamir), CC BY 4.0.
+   Shared typography, header, footer, FAQ and booking components are reused from the approved pages. */
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--city-header-height,112px) + var(--ararat-page-gutter));color-scheme:light}
+.restaurants-page{background:var(--ararat-color-surface);font-family:var(--ararat-font-body);color:var(--ararat-color-text)}
+.restaurants-page *, .r-booking-form *{box-sizing:border-box}
+.restaurants-page :is(a,button,input,select,textarea,summary):focus-visible,.city-dialog :is(a,button,input,select,textarea):focus-visible{outline:2px solid var(--ararat-color-accent);outline-offset:4px}
+.restaurants-page :is(h1,h2,h3,p,dl,figure){margin:0}
+.restaurants-page .city-heading{margin:0 0 var(--ararat-space-heading)}
+.r-section{margin-top:var(--ararat-space-section)}
+.restaurants-page .city-prose{font:400 var(--ararat-font-size-body)/1.55 var(--ararat-font-body);letter-spacing:.2px;text-align:justify;text-align-last:left}
+.restaurants-page .city-hero h1{margin:20px 0 16px}
+.restaurants-page .city-hero__subtitle{color:var(--ararat-color-inverse)}
+.restaurants-page .city-hero__content{padding-block:64px}
+.restaurants-page .city-hero .city-actions{justify-content:center;margin-top:var(--ararat-space-actions)}
+.restaurants-page .city-hero__content .city-button{color:var(--ararat-color-inverse)}
+.restaurants-page .city-actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:var(--ararat-space-actions)}
+.restaurants-page .city-button{font-size:var(--ararat-font-size-cta);line-height:1.45;min-height:51px;white-space:normal;max-width:100%}
+.restaurants-page .city-button:hover,.city-dialog .city-button:hover{background:var(--ararat-color-accent);color:var(--ararat-color-inverse)}
+.restaurants-page .city-button:active,.city-dialog .city-button:active{border-color:var(--ararat-color-control);background:var(--ararat-color-control);color:var(--ararat-color-inverse)}
+.r-venue-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--ararat-space-card-gap)}
+.restaurants-page .r-restaurants-intro{margin:0 0 var(--ararat-space-component)}
+.r-venue-nav a{padding:24px 0;border-top:1px solid var(--ararat-color-accent);border-bottom:1px solid var(--ararat-color-border);color:var(--ararat-color-text);display:flex;flex-direction:column;gap:12px;text-decoration:none;text-align:center}
+.r-venue-nav a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.r-venue-nav strong{font:400 var(--ararat-font-size-subsection)/1.2 var(--ararat-font-display);color:var(--ararat-color-title)}
+.r-venue-nav span{font-size:var(--ararat-font-size-secondary);line-height:1.55}
+.r-venue-nav small{font-size:13px;font-variant-numeric:tabular-nums;margin-top:auto;color:var(--ararat-color-muted)}
+.r-venue{scroll-margin-top:0}
+.r-venue-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--ararat-space-component);row-gap:16px;align-items:stretch}
+.r-venue-grid .r-gallery{display:grid;grid-template-rows:subgrid;grid-column:1;grid-row:1/span 2;row-gap:16px}
+.r-venue-grid--reverse .r-gallery{grid-column:2;grid-row:1/span 2}
+.r-venue-grid--reverse .r-venue-copy{grid-column:1;grid-row:1}
+.r-gallery{position:relative;min-width:0}
+.r-photo-link{display:block;position:relative;aspect-ratio:1;align-self:start;overflow:hidden}
+.r-photo-link::after{content:"";position:absolute;inset:0;border:1px solid var(--ararat-color-border);pointer-events:none}
+.r-photo-link img{display:block;width:100%;height:100%;object-fit:cover}
+.r-photo-viewport{position:relative;overflow:hidden;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;cursor:grab}
+.r-photo-viewport.is-dragging{cursor:grabbing}
+.r-photo-track{position:absolute;inset:0;display:flex;width:100%;height:100%;transform:translate3d(-100%,0,0)}
+.r-photo-track>img{display:block;flex:0 0 100%;width:100%;min-width:0;max-width:none;height:100%;object-fit:cover;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.r-photo-viewport:is(.is-dragging,.is-animating) .r-photo-track{will-change:transform}
+#restaurant-gallery-dialog .r-modal-photo-frame{aspect-ratio:4/3;max-height:65dvh;min-height:160px;background:var(--ararat-color-dark)}
+#restaurant-gallery-dialog .r-photo-track>img{width:100%;height:100%;max-height:none;object-fit:contain;background:var(--ararat-color-dark)}
+.r-gallery-controls{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:0}
+.r-gallery-controls>span{min-width:48px;text-align:center;color:var(--ararat-color-muted);font-size:13px;font-variant-numeric:tabular-nums}
+.r-arrow{display:inline-grid;place-items:center;flex:0 0 44px;height:44px;min-height:44px;width:44px;padding:0;border:1px solid var(--ararat-color-accent);background:var(--ararat-color-surface);color:var(--ararat-color-accent);line-height:0;cursor:pointer}
+.r-arrow>svg,#restaurant-gallery-dialog .city-gallery__arrow>svg{display:block;width:24px;height:24px;pointer-events:none}
+.r-arrow:hover{background:var(--ararat-color-accent);color:var(--ararat-color-inverse)}
+.r-venue-copy{display:flex;flex-direction:column;grid-column:2;grid-row:1;min-width:0}
+.r-venue-copy>*{flex-shrink:0}
+.r-venue-grid>.r-venue-links{grid-column:2;grid-row:2;align-self:center;justify-self:stretch;margin:0}
+.r-venue-grid--reverse>.r-venue-links{grid-column:1}
+.restaurants-page .r-cuisine{font:600 var(--ararat-font-size-card-title)/1.4 var(--ararat-font-body);margin-bottom:var(--ararat-space-subheading);color:var(--ararat-color-title)}
+.restaurants-page .r-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;margin-top:var(--ararat-space-component);padding:24px 0;border-top:1px solid var(--ararat-color-border);border-bottom:1px solid var(--ararat-color-border)}
+.r-facts dt{color:var(--ararat-color-muted);font:400 12px/1.5 var(--ararat-font-body);margin-bottom:8px}
+.r-facts dd{margin:0;font:500 var(--ararat-font-size-secondary)/1.5 var(--ararat-font-body);font-variant-numeric:tabular-nums}
+.r-facts a{display:inline-flex;align-items:center;min-height:28px;color:var(--ararat-color-text)}
+@font-face{font-family:"Ararat Facts Regular";font-style:normal;font-weight:400;font-display:block;src:url("assets/f1056e3b9b817c2201cd.woff2") format("woff2")}
+@font-face{font-family:"Ararat Facts Brands";font-style:normal;font-weight:400;font-display:block;src:url("assets/48a91f43ee1910988f6e.woff2") format("woff2")}
+@font-face{font-family:"Ararat Facts Solid";font-style:normal;font-weight:900;font-display:block;src:url("assets/16bcd2ff1dd61aeec852.woff2") format("woff2")}
+.r-facts dd,.r-facts .r-fact-phone{display:flex;align-items:center;gap:8px}
+.r-fact-icon{display:inline-block;flex:0 0 18px;width:18px;text-align:center;font-size:18px;line-height:1;color:var(--ararat-color-text);font-style:normal}
+.r-fact-icon--clock{font-family:"Ararat Facts Regular";font-weight:400}
+.r-fact-icon--clock::before{content:"\f017"}
+.r-fact-icon--tie{font-family:"Ararat Facts Brands";font-weight:400}
+.r-fact-icon--tie::before{content:"\f27e"}
+.r-fact-icon--phone{font-family:"Ararat Facts Solid";font-weight:900}
+.r-fact-icon--phone::before{content:"\f879"}
+@media(max-width:767px){.r-fact-icon{flex-basis:16px;width:16px;font-size:16px}}
+.r-venue-grid>.r-venue-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 24px;min-height:44px}
+.r-venue-links .r-detail-link{margin:0}
+.r-venue-links>.city-link{justify-self:center;font-size:13px;min-height:28px;padding-block:4px;text-align:center}
+.restaurants-page .r-note{margin-top:var(--ararat-space-paragraph);font:400 var(--ararat-font-size-secondary)/1.55 var(--ararat-font-body);color:var(--ararat-color-menu-text)}
+.r-detail-link{display:inline-block;margin-top:20px;padding-block:4px;min-height:28px;font-size:13px}
+.r-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ararat-space-card-gap)}
+.r-service-grid article{display:flex;flex-direction:column;min-width:0}
+.r-service-grid img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.restaurants-page .r-service-grid h3{margin-top:24px;margin-bottom:var(--ararat-space-subheading);color:var(--ararat-color-title);font:600 var(--ararat-font-size-card-title)/1.4 var(--ararat-font-body);text-transform:none}
+.restaurants-page .r-service-grid .city-actions{margin-top:auto;padding-top:var(--ararat-space-actions)}
+.r-service-grid .city-link{font-size:13px;min-height:32px;display:inline-flex;align-items:center}
+.r-service-facts{display:grid;align-content:end;list-style:none;margin:0;padding:0;font:400 var(--ararat-font-size-secondary)/1.5 var(--ararat-font-body)}
+.r-service-facts li,.r-service-facts a{display:flex;align-items:center;gap:8px;min-height:24px}
+.r-service-facts a{font:inherit;color:var(--ararat-color-text)}
+@media(max-width:767px){.r-service-facts{font-size:13px}}
+.r-group{padding-block:var(--ararat-space-section)}
+.r-group-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--ararat-space-component);align-items:center}
+.r-group-grid .city-prose{color:var(--ararat-color-inverse)}
+.r-group-grid>div{justify-self:end;text-align:center}
+.r-group-grid .r-detail-link{color:var(--ararat-color-inverse);display:block}
+.r-offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--ararat-space-card-gap)}
+.r-offer-grid article{display:flex;flex-direction:column;min-width:0}
+.r-offer-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.restaurants-page .r-offer-grid h3{font:600 var(--ararat-font-size-card-title)/1.4 var(--ararat-font-body);color:var(--ararat-color-title);text-transform:uppercase;margin-top:24px;margin-bottom:var(--ararat-space-subheading)}
+.r-offer-description{font:400 var(--ararat-font-size-secondary)/1.55 var(--ararat-font-body);color:var(--ararat-color-menu-text);margin-bottom:16px}
+.r-offer-grid article>.city-link{align-self:start;font-size:13px;min-height:28px;margin-top:auto}
+.restaurants-page .city-faq__answer p{font-size:var(--ararat-font-size-secondary);line-height:1.55}
+.r-contact-grid{display:grid;grid-template-columns:2fr 1fr;gap:var(--ararat-space-component)}
+.r-contact-grid h3{font:400 var(--ararat-font-size-subsection)/1.2 var(--ararat-font-display);color:var(--ararat-color-heading);margin-bottom:var(--ararat-space-subheading)}
+.r-contact-actions{display:flex;flex-direction:column;gap:20px;align-items:start}
+.r-contact-actions .city-link{font-size:14px;min-height:28px}
+.restaurants-page #contacts{padding-bottom:var(--ararat-space-section)}
+.restaurants-page .city-map{margin:0}
+.restaurants-version .elementor-location-footer{margin:0;text-align:left}
+.restaurants-version .elementor-location-footer .elementor-section-boxed>.elementor-container{max-width:1140px}
+.r-booking-dialog{width:min(640px,calc(100% - 32px))}
+.r-booking-form{font-family:var(--ararat-font-body);font-size:14px;color:var(--ararat-color-inverse)}
+.r-booking-form a{color:var(--ararat-color-inverse);text-decoration:underline;text-underline-offset:3px}
+.r-form-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:24px}
+.r-form-fields>label{display:flex;flex-direction:column;gap:8px;min-width:0;font-size:13px;color:var(--ararat-color-inverse)}
+.r-form-fields :is(input,select,textarea){appearance:auto;min-width:0;width:100%;min-height:48px;padding:12px;background:var(--ararat-color-dark);color:var(--ararat-color-inverse);border:1px solid var(--ararat-color-accent);border-radius:0;font:400 16px/1.4 var(--ararat-font-body)}
+.r-form-fields input:is([type=date],[type=time]){color-scheme:dark;min-width:0}
+.r-form-fields input[aria-invalid=true]{border:2px solid var(--ararat-color-heading)}
+.r-field-wide{grid-column:1/-1}
+.r-field-error{color:var(--ararat-color-heading);font:400 12px/1.5 var(--ararat-font-body)}
+.r-field-error[hidden],[hidden]{display:none!important}
+.r-booking-form>.r-field-error{display:block;margin:-16px 0 24px}
+.r-booking-form .r-form-result{font-size:14px;line-height:1.6;padding:20px;border:1px solid var(--ararat-color-accent);margin:24px 0 0}
+#restaurant-gallery-dialog .city-gallery__photo{background:var(--ararat-color-dark);width:100%;min-height:160px}
+@media(max-width:1199px){.restaurants-page .city-hero__content{padding-block:64px}}
+@media(max-width:1024px){.r-venue-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.r-venue-grid{gap:32px}.r-group-grid{grid-template-columns:1fr}.r-group-grid>div{justify-self:start;text-align:left}.r-offer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.restaurants-page .city-hero__content{padding-block:48px}.restaurants-page .city-hero h1{font-size:var(--ararat-font-size-h1)}.restaurants-page .city-hero__subtitle{font-size:16px;line-height:1.5}.r-venue-nav{gap:24px}.r-venue-nav a{padding-block:20px;gap:12px}.r-venue-nav strong{font-size:25px}.r-venue-nav span{font-size:13px}.r-venue-grid{grid-template-columns:1fr;gap:var(--ararat-space-component)}.r-venue-grid--reverse .r-gallery,.r-venue-grid--reverse .r-venue-copy{grid-column:auto;grid-row:auto}.r-photo-link img{aspect-ratio:1}.restaurants-page .r-facts{grid-template-columns:1fr 1fr!important;margin-top:var(--ararat-space-component)}.r-facts dd{font-size:13px}.r-facts a{font-size:12px}.restaurants-page .city-actions{gap:12px}.r-service-grid,.r-contact-grid{grid-template-columns:1fr}.r-service-grid{gap:var(--ararat-space-component)}.r-offer-grid{grid-template-columns:1fr}.r-group-grid{gap:var(--ararat-space-component)}.r-form-fields{gap:16px}.r-contact-actions{gap:16px}.city-dialog__body{padding:24px}.r-form-fields{grid-template-columns:1fr}.r-field-wide{grid-column:auto}.r-booking-dialog{max-height:calc(100dvh - 24px)}.r-booking-form .r-form-result{padding:16px}.r-venue-copy .city-actions .city-button{flex:1 1 200px}.r-venue-copy .r-detail-link{display:block;text-align:center}}
+@media(max-width:359px){.r-venue-nav strong{font-size:23.2px}.r-venue-nav span{font-size:12px}.restaurants-page .r-facts{grid-template-columns:1fr!important}.r-venue-nav small{font-size:12px}.r-venue-nav{grid-template-columns:minmax(0,1fr);column-gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.restaurants-page *, .city-dialog *, .city-approved-header *{transition:none!important;animation:none!important}}
+/* Shared room booking is the final row of the hero, without covering its content. */
+.restaurants-page .restaurant-hero>.city-booking-native{margin:0;align-self:end;width:100%;background:var(--ararat-color-dark)}
+
+.restaurants-page :is(.r-venue-copy,.r-service-grid) .city-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch}
+
+.restaurants-page :is(.r-venue-copy,.r-service-grid) .city-actions>.city-button{width:100%;min-width:0;height:auto}
+.restaurants-page .r-service-grid .city-actions>.city-link{display:flex;align-items:center;justify-content:center;align-self:end;min-height:24px;height:24px;text-align:center}
+@supports(grid-template-rows:subgrid){
+  .r-service-grid,.r-offer-grid{row-gap:0}
+  .r-service-grid article,.r-offer-grid article{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}
+  .restaurants-page .r-service-grid .city-actions{margin-top:var(--ararat-space-actions);padding-top:0}
+  .r-offer-grid article:nth-child(n+4){padding-top:var(--ararat-space-card-gap)}
+  @media(max-width:1024px){.r-offer-grid article:nth-child(n){padding-top:0}.r-offer-grid article:nth-child(n+3){padding-top:var(--ararat-space-card-gap)}}
+  @media(max-width:767px){
+    .r-service-grid{row-gap:var(--ararat-space-component)}
+    .r-offer-grid{row-gap:var(--ararat-space-card-gap)}
+    .r-service-grid article,.r-offer-grid article{display:flex;grid-row:auto}
+    .r-offer-grid article:nth-child(n){padding-top:0}
+  }
+}
+@media(max-width:767px){
+  .restaurants-page :is(.r-venue-copy,.r-service-grid) .city-actions{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:1100px){
+  .r-venue-grid .r-photo-link{width:100%;height:var(--r-venue-frame-height,692px);aspect-ratio:auto}
+  .restaurants-page .r-venue-copy .r-venue-description{margin-bottom:var(--ararat-space-component)}
+  .restaurants-page .r-venue-copy .r-facts{margin-top:auto;padding-block:16px;row-gap:16px}
+  .restaurants-page .r-venue-copy .city-actions{margin-top:var(--ararat-space-actions);padding-top:0}
+}
+@media(max-width:1099px){
+  .r-venue-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:var(--ararat-space-component);max-width:640px;margin-inline:auto}
+  .r-venue-grid .r-gallery,.r-venue-grid .r-venue-copy{display:block;grid-column:auto;grid-row:auto}
+  .r-venue-grid>.r-venue-links{grid-column:auto;grid-row:auto}
+  .r-venue-grid .r-gallery-controls{margin-top:16px}
+}
+@media(max-width:767px){
+  .r-venue-grid>.r-venue-links{column-gap:16px}
+}

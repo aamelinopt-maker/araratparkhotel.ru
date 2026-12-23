@@ -1,0 +1,41 @@
+/* Ararat spacing standard v1. Copy into each standalone page package. */
+:root {
+  --ararat-content-width: 1100px;
+  --ararat-page-gutter: 24px;
+  --ararat-space-section: 88px;
+  --ararat-space-heading: 40px;
+  --ararat-space-component: 48px;
+  --ararat-space-actions: 32px;
+  --ararat-space-paragraph: 24px;
+  --ararat-space-subheading: 20px;
+  --ararat-space-card: 32px;
+  --ararat-space-card-compact: 24px;
+  --ararat-space-card-gap: 32px;
+  --ararat-space-small: 8px;
+}
+.ararat-container {
+  width: min(calc(100% - 2 * var(--ararat-page-gutter)), var(--ararat-content-width));
+  margin-inline: auto;
+}
+.ararat-section { margin-block: 0; padding-block: var(--ararat-space-section); }
+/* Same-background sections: the preceding section already supplies the gap. */
+.ararat-section--continued { padding-block-start: 0; }
+.ararat-section-heading { margin: 0 0 var(--ararat-space-heading); }
+.ararat-prose > p { margin-block: 0; }
+.ararat-prose > p + p { margin-block-start: var(--ararat-space-paragraph); }
+.ararat-actions { margin-block-start: var(--ararat-space-actions); }
+.ararat-card { padding: var(--ararat-space-card); }
+@media (max-width: 767px) {
+  :root {
+    --ararat-page-gutter: 16px;
+    --ararat-space-section: 56px;
+    --ararat-space-heading: 28px;
+    --ararat-space-component: 32px;
+    --ararat-space-actions: 24px;
+    --ararat-space-paragraph: 20px;
+    --ararat-space-subheading: 16px;
+    --ararat-space-card: 24px;
+    --ararat-space-card-compact: 20px;
+    --ararat-space-card-gap: 24px;
+  }
+}

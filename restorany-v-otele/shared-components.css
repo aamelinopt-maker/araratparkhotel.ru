@@ -1,0 +1,126 @@
+/* Shared Ararat shell, typography, forms and FAQ. */
+html { font-size: 16px; scrollbar-gutter: auto; overflow: visible; scroll-behavior: smooth; scroll-padding-top: 130px; }
+body.city-version { overflow-x: hidden; margin: 0; background: var(--ararat-color-surface); }
+.city-version .elementor-location-header { position: sticky; top: 0; z-index: 90; margin: 0; background: var(--ararat-color-text); }
+.city-version .elementor-location-header .elementor-container { max-width: 100%; }
+.city-version .elementor-location-header .elementor-widget-wrap { align-content: center; }
+.city-version .elementor-location-header .elementor-invisible { visibility: visible; }
+.city-version .elementor-location-footer { margin: 0; }
+.city-version .elementor-location-footer .elementor-invisible { visibility: visible; }
+.city-version .elementor-location-footer .elementor-heading-title { font-family: var(--ararat-font-body); }
+.city-version .elementor-location-footer .rating { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: -5px; }
+.city-version .elementor-location-footer .rating-item { display: flex; align-items: center; color: #B89F83; /* Exact approved shared-footer rating color. */ font: 700 15px/1.6 var(--ararat-font-body); }
+.city-version .elementor-location-footer .rating-img img { width: auto; height: 22px; margin-right: 10px; }
+.city-version .elementor-location-footer .rating-number { display: flex; align-items: center; }
+.city-page, .city-dialog { color: var(--ararat-color-text); font-family: var(--ararat-font-body); font-size: 16px; line-height: 1.55; }
+.city-page *, .city-dialog * { box-sizing: border-box; }
+.city-page :is(h1,h2,h3,p,figure,dl,ul) { margin: 0; }
+.city-page :is(button,input,select), .city-dialog :is(button,input,select) { font-family: var(--ararat-font-body); border-radius: 0; }
+.city-page a { color: inherit; }
+.city-page .city-link { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--ararat-color-accent); }
+.city-page .city-link:hover { text-decoration-thickness: 2px; }
+.city-page :is(a,button,input,select,summary):focus-visible, .city-dialog :is(a,button,input,select):focus-visible,
+.city-version header :is(a,[role=button]):focus-visible { outline: 2px solid var(--ararat-color-accent); outline-offset: 4px; }
+.city-page .city-heading { margin: 0 0 var(--ararat-space-heading); color: var(--ararat-color-heading); font: 400 var(--ararat-font-size-h2)/1.1 var(--ararat-font-display); text-align: center; letter-spacing: 0; }
+.city-page .city-subheading { margin: 0 0 var(--ararat-space-subheading); color: var(--ararat-color-heading); font: 400 var(--ararat-font-size-subsection)/1.15 var(--ararat-font-display); }
+.city-page .city-prose { font: 400 var(--ararat-font-size-body)/1.55 var(--ararat-font-body); letter-spacing: .2px; text-align: justify; text-align-last: left; }
+.city-prose p + p { margin-top: var(--ararat-space-paragraph); }
+.city-page .city-small, .city-dialog .city-small { font: 400 var(--ararat-font-size-secondary)/1.55 var(--ararat-font-body); }
+.city-page .city-section { margin: 0; padding: var(--ararat-space-section) 0; }
+.city-page .city-section--continued { padding-top: 0; }
+.city-page .city-button, .city-dialog .city-button { display: inline-flex; align-items: center; justify-content: center; min-height: 51px; max-width: 100%; padding: 16px 29px; border: 1px solid var(--ararat-color-accent); color: var(--ararat-color-accent); background: transparent; font: 600 var(--ararat-font-size-cta)/1.45 var(--ararat-font-body); letter-spacing: .75px; text-align: center; text-transform: uppercase; cursor: pointer; text-decoration: none; transition: background .18s, color .18s; }
+.city-page .city-button:is(:hover,:focus-visible), .city-dialog .city-button:is(:hover,:focus-visible) { color: var(--ararat-color-inverse); background: var(--ararat-color-accent); }
+.city-page .city-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 32px; margin-top: var(--ararat-space-actions); }
+.city-page .city-dark { background: var(--ararat-color-dark); color: var(--ararat-color-inverse); }
+.city-page .city-dark :is(.city-heading,.city-subheading) { color: var(--ararat-color-heading); }
+.city-page .city-dark .city-button { color: var(--ararat-color-accent); }
+.city-page .city-dark .city-button:is(:hover,:focus-visible) { color: var(--ararat-color-inverse); }
+.city-hero { display: grid; position: relative; isolation: isolate; min-height: calc(61vh - 48px); background: var(--ararat-color-dark); overflow: hidden; }
+.city-hero__photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center 52%; }
+.city-hero > picture { display: contents; }
+.city-hero > picture > source { display: none; }
+.city-version svg.city-site-icon { display: inline-block; width: 1em; height: 1em; fill: currentColor; vertical-align: middle; }
+.city-version .elementor-menu-toggle .city-site-icon { width: var(--nav-menu-icon-size); height: var(--nav-menu-icon-size); }
+.city-version .elementor-menu-toggle[aria-expanded=false] .elementor-menu-toggle__icon--close,
+.city-version .elementor-menu-toggle[aria-expanded=true] .elementor-menu-toggle__icon--open { display: none; }
+
+.city-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--ararat-color-hero-overlay); }
+.city-hero__content { width: min(calc(100% - 2 * var(--ararat-page-gutter)), 860px); margin: auto; padding: 64px 0; text-align: center; }
+
+.city-page .city-hero__eyebrow { color: var(--ararat-color-hero-muted); font: 600 var(--ararat-font-size-eyebrow)/1.25 var(--ararat-font-body); letter-spacing: 2px; text-transform: uppercase; }
+.city-page .city-hero h1 { margin: 20px 0 16px; color: var(--ararat-color-heading); font: 400 var(--ararat-font-size-h1)/1 var(--ararat-font-display); letter-spacing: 0; }
+.city-page .city-hero__subtitle { max-width: 700px; margin: 0 auto; color: #B2B2B2; /* Exact existing subtitle color of the approved Fitness hero. */ font: 700 var(--ararat-font-size-hero-subtitle)/1.75 var(--ararat-font-body); }
+
+.city-booking__form { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.25fr auto; align-items: center; gap: 16px; }
+.city-page .city-booking__intro strong { display: block; font: 400 1.28rem/1.2 var(--ararat-font-body); }
+.city-page .city-booking__intro span { display: block; margin-top: 8px; font-size: 12px; }
+.city-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; margin: 0; padding: 8px 12px; border: 1px solid var(--ararat-color-accent); font: 400 12px/1.25 var(--ararat-font-body); }
+.city-field :is(input,select) { width: 100%; min-width: 0; height: 26px; padding: 0; border: 0; background: transparent; color: var(--ararat-color-inverse); font: 700 .86rem/1.2 var(--ararat-font-body); }
+.city-page .city-booking .city-field { height: 51px; justify-content: center; gap: 0; padding: 6px 12px; color: var(--ararat-color-hero-muted); font: 400 .65rem/1 var(--ararat-font-body); }
+.city-field input[type=date] { color-scheme: dark; }
+.city-field select option { color: var(--ararat-color-text); background: var(--ararat-color-surface); }
+.city-dark .city-field, .city-dialog .city-field { color: var(--ararat-color-inverse); }
+.city-booking .city-button { height: 51px; }
+/* FAQ uses the same container, rows and typography as Fitness and SPA. */
+.city-faq { width: 100%; margin: 0; border-top: 1px solid var(--ararat-color-border); }
+.city-faq details { border-bottom: 1px solid var(--ararat-color-border); }
+.city-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 17px 0; font: 500 .98rem/1.35 var(--ararat-font-body); color: var(--ararat-color-title); cursor: pointer; list-style: none; }
+.city-faq summary::-webkit-details-marker { display: none; }
+.city-faq summary::after { content: "+"; flex: 0 0 auto; color: var(--ararat-color-accent); font: 400 1.35rem/1 var(--ararat-font-body); }
+.city-faq details[open] summary::after { content: "−"; }
+.city-faq__answer { color: var(--ararat-color-muted); padding: 0; }
+.city-page .city-faq__answer p { max-width: 950px; margin: -3px 0 17px; font: 400 var(--ararat-font-size-secondary)/1.55 var(--ararat-font-body); }
+.city-page .city-faq__answer .city-link { color: var(--ararat-color-accent); }
+.city-page .city-faq__answer .city-link:hover { color: var(--ararat-color-title); }
+@media (max-width:767px) { .city-page .city-faq__answer p { text-align: justify; text-align-last: left; } }
+
+.city-page .city-map { padding: 0; background: var(--ararat-color-dark); }
+.city-map__stage { position: relative; width: 100%; background: var(--ararat-color-surface); }
+.city-map__diagram { display: block; }
+
+.city-dialog { width: min(620px,calc(100% - 32px)); max-width: 100%; max-height: calc(100dvh - 32px); padding: 0; border: 1px solid var(--ararat-color-accent); background: var(--ararat-color-dark); color: var(--ararat-color-inverse); overflow: auto; }
+.city-dialog::backdrop { background: var(--ararat-color-hero-overlay); }
+.city-dialog__head { display: flex; gap: 24px; justify-content: space-between; align-items: center; padding: 24px 32px; border-bottom: 1px solid var(--ararat-color-control); }
+.city-dialog__head h2 { margin: 0; color: var(--ararat-color-heading); font: 400 29.6px/1.2 var(--ararat-font-display); }
+.city-dialog__close, .city-gallery__arrow { display: inline-grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; padding: 0; border: 1px solid var(--ararat-color-accent); background: var(--ararat-color-dark); color: var(--ararat-color-heading); font: 400 24px/1 var(--ararat-font-body); cursor: pointer; }
+.city-dialog__body { padding: var(--ararat-space-card); }
+.city-dialog__body > p { margin: 0 0 24px; }
+.city-dialog__fields { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px; }
+.city-dialog .city-field { padding: 12px; }
+.city-dialog .city-field--full { grid-column: 1/-1; }
+.city-dialog .city-small { color: var(--ararat-color-inverse); }
+.city-dialog .city-button { color: var(--ararat-color-accent); width: 100%; }
+.city-dialog [role=status] { margin: 20px 0 0; }
+.city-dialog .city-online-link { display: block; margin-top: 20px; color: var(--ararat-color-inverse); font-size: 13px; text-decoration: underline; text-underline-offset: 4px; }
+.city-gallery { width: min(1100px,calc(100% - 32px)); }
+.city-gallery figure { margin: 0; }
+.city-gallery__photo { width: 100%; height: auto; max-height: 65dvh; object-fit: contain; display: block; }
+.city-gallery__controls { display: flex; justify-content: center; align-items: center; gap: 24px; padding: 20px; }
+.city-gallery figcaption { padding: 0 24px 24px; text-align: center; font-size: 13px; }
+.city-version .city-top { position: fixed; z-index: 350; right: 20px; bottom: 20px; display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; border: 0; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 0 5px rgba(0,0,0,.17); color: var(--ararat-color-control); font: 400 16px/1.6 var(--ararat-font-body); opacity: 0; pointer-events: none; text-decoration: none; backface-visibility: hidden; transform: translateX(100%); transition: opacity .25s, transform .25s, color .25s; }
+.city-version .city-top.button-show { opacity: 1; transform: none; pointer-events: auto; }
+.city-version .city-top::after { content: ""; font-family: "woodmart-font"; }
+.city-version .city-top:hover { color: var(--color-gray-500, #767676); }
+@media(max-width:1024px) { .city-version .city-top { right: 12px; bottom: 12px; width: 40px; height: 40px; font-size: 14px; } }
+@media(max-width:1199px) { .city-booking__form { grid-template-columns: 1fr 1fr 1fr auto; } .city-booking__intro { grid-column: 1/-1; } }
+@media(max-width:1024px) { html { scroll-padding-top: 90px; } }
+
+@media(max-width:767px) {
+  .city-hero { min-height: 0; }
+  .city-hero__content { max-width: 480px; padding: 48px 0; }
+  .city-page .city-hero__subtitle { font-size: 16px; line-height: 1.5; }
+  .city-page .city-hero__eyebrow { font-size: 12.8px; }
+  .city-booking__form { grid-template-columns: 1fr 1fr; }
+  .city-booking__intro { display: none; }
+  .city-booking__form > .city-field:nth-of-type(3), .city-booking__form > button { grid-column: 1/-1; }
+  .city-booking .city-button { height: 51px; }
+
+  .city-page .city-actions { gap: 16px; }
+
+  .city-dialog__head { padding: 20px 24px; gap: 16px; }
+  .city-dialog__head h2 { font-size: 25px; }
+  .city-dialog__fields { gap: 16px; }
+  .city-dialog__fields .city-field--full { grid-column: 1/-1; }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } .city-page * { transition: none !important; } }
+@media print { .elementor-location-header, .city-booking, .city-dialog, .city-top { display: none; } }

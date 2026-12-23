@@ -1,0 +1,25 @@
+.r-hotel-services{display:flex;gap:var(--ararat-space-small);min-width:0}
+.r-hotel-service{position:relative;flex:1 1 0;min-width:0;height:520px;overflow:hidden;transition:flex-grow 500ms cubic-bezier(.19,1,.22,1)}
+.r-hotel-service.is-active{flex-grow:2}
+.r-hotel-service>img{display:block;width:100%;height:100%;object-fit:cover}
+.r-hotel-service-trigger{position:absolute;inset:0;z-index:1;width:100%;height:100%;padding:0;border:0;border-radius:0;background:transparent;cursor:pointer}
+.restaurants-page .r-hotel-service-trigger:is(:hover,:active,:focus){background:transparent;box-shadow:none}
+.r-hotel-service-trigger:focus-visible{outline:2px solid var(--ararat-color-inverse)!important;outline-offset:-8px!important}
+.r-hotel-service-content{position:absolute;inset:0;z-index:2;display:flex;align-items:center;padding:var(--ararat-space-card);color:var(--ararat-color-inverse);background:var(--ararat-color-hero-overlay);pointer-events:none;transition:opacity 300ms ease}
+.r-hotel-services.is-ready .r-hotel-service-content{opacity:0}
+.r-hotel-services.is-ready .is-active .r-hotel-service-content{opacity:1;transition-delay:500ms}
+.r-hotel-service-inner{width:100%;min-width:0}
+.restaurants-page .r-hotel-service-title{margin:0 0 var(--ararat-space-subheading);font:400 var(--ararat-font-size-subsection)/1.2 var(--ararat-font-display);color:var(--ararat-color-inverse);text-transform:none}
+.r-hotel-service-content p{font:400 var(--ararat-font-size-secondary)/1.55 var(--ararat-font-body);text-align:left}
+.r-hotel-service-content .city-button{display:inline-flex;margin-top:var(--ararat-space-actions);color:var(--ararat-color-inverse);pointer-events:auto}
+.r-hotel-service-content[inert] .city-button{pointer-events:none}
+@media(max-width:767px){
+  .r-hotel-services{flex-direction:column}
+  .r-hotel-service{flex:0 0 160px;width:100%;height:auto;transition:flex-basis 500ms cubic-bezier(.19,1,.22,1)}
+  .r-hotel-service.is-active{flex:0 0 var(--r-hotel-service-open-height,520px)}
+  .r-hotel-service>img{position:absolute;inset:0}
+  .r-hotel-service-content{padding:var(--ararat-space-card)}
+}
+@media(prefers-reduced-motion:reduce){
+  .r-hotel-service,.r-hotel-service-content{transition:none!important}
+}

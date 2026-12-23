@@ -1,0 +1,24 @@
+/* Shared type roles. Copy with ararat-fonts.css into each offline page. */
+:root {
+  --ararat-font-body: "Montserrat", sans-serif;
+  --ararat-font-display: "Playfair Display", serif;
+  --ararat-font-size-h1: 3.4rem;
+  --ararat-font-size-h2: clamp(2rem, 3vw, 2.8rem);
+  --ararat-font-size-subsection: clamp(1.45rem, 2.1vw, 1.85rem);
+  --ararat-font-size-body: clamp(1.02rem, 1.38vw, 1.25rem);
+  --ararat-font-size-card-title: 1.05rem;
+  --ararat-font-size-secondary: .92rem;
+  --ararat-font-size-cta: .72rem;
+  --ararat-font-size-eyebrow: .8rem;
+  --ararat-font-size-hero-subtitle: 1.2rem;
+  --ararat-font-size-hours: .9rem;
+}
+.ararat-heading { color: var(--ararat-color-heading); font: 400 var(--ararat-font-size-h2)/1.1 var(--ararat-font-display); text-align: center; letter-spacing: 0; }
+.ararat-prose { color: var(--ararat-color-text); font: 400 var(--ararat-font-size-body)/1.55 var(--ararat-font-body); letter-spacing: .2px; text-align: justify; text-align-last: left; }
+@media (max-width: 767px) {
+  :root {
+    --ararat-font-size-h1: 2.3rem;
+    --ararat-font-size-hero-subtitle: 1rem;
+    --ararat-font-size-hours: .8125rem;
+  }
+}
